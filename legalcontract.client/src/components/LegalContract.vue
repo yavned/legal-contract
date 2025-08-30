@@ -171,7 +171,7 @@
           if (response.ok) {
             this.contracts = await response.json();
           } else {
-            throw new Error('Failed to fetch contracts');
+            throw new Error('Unable to load contracts. The API service might be offline. Start the API and refresh this page once it’s running');
           }
         } catch (err) {
           this.error = err instanceof Error ? err.message : 'An error occurred';
