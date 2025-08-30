@@ -1,0 +1,6 @@
+@LegalContract.Server_HostAddress = http://localhost:5039
+
+GET {{LegalContract.Server_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
